@@ -5,8 +5,8 @@ We aim to solve this problem by developing an android/ web application where use
 
 #Functional Requirements
 ##Account related:
--As a new user, I want to create an account so that I can log into the app. <br/>
--As a registered user, I want to pull rating data from third party websites to enable the app to recommend movies to me.<br/>
+- As a new user, I want to create an account so that I can log into the app. <br/>
+- As a registered user, I want to pull rating data from third party websites to enable the app to recommend movies to me.<br/>
 -As a user, I want to edit my name/password so that I can update my account information.<br/>
 -As a user, I want to keep my account logged in so that I don’t need to log in every time when launching the app.<br/>
 -As a user, I want to log out so that I can switch to another account.<br/>
