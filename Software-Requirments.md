@@ -13,8 +13,9 @@
 - As a user, I want to view my rating history so that I can edit my ratings.
 - As a user, I want to delete/edit my rating so that I can update my rating information.
 - As a user, I want to bookmark some movies so that I can get back to them in a later time.
+- As a user, I want to remove the bookmark of a movie so that I can delete it when I'm not interested in it. 
 - As a user, I want to view all my bookmarked movies so that I know what movies can be watched next.
-- As a user, I want to view the details of movies.
+- As a user, I want to view the details of movies when I click into the page of the movie.
 - As a user, I want to search a particular movie so that I can view the details of it and rate it.
 - As a user, I want to have some recommended movies which I may like so that I can watch them when I am free.
 - As a user, I want to view the current showing movie and their expected satisfaction for me so that I can decide which movie to watch with no prior knowledge about the movie.
