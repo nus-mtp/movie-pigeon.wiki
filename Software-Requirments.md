@@ -31,6 +31,13 @@
 - The app should have low response time(<3000ms) for searching a movie.
 - The app should be able to run on Android OS for versions not earlier than KitKat 19.
 - The app should have a UI to fit the fixed screen resolution of 480x800 hdpi.
-- The algorithm should be able to calculate the recommended movies in a relative short time when the data size grows big(>1GB).
+- The app should not occupy more than 100Mb of RAM when running on large data size.
+- The algorithm should be iable to calculate the recommended movies in a relative short time when the data size grows big(>1GB).
+
 
 #Abuser stories and Misuse cases
+- As a hacker, I want to login to other's account by trying all possible passwords so that I can steal the information.
+- As a hacker, I want to edit the user's name/password without logging in into the server.
+- As a hacker, I want to edit the user's ratings by sending fake request to the server.
+- As a hacker, I want to perform unexpected transactions on the server with CSRF attack.
+- As a hacker, I want to steal the database data through account enumeration attack.
