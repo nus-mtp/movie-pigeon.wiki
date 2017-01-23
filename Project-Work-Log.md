@@ -6,9 +6,19 @@
 ###[@Sheng Xuan](https://github.com/Sheng-Xuan):
 * Consolidate and write the draft of user requirements.
 
+###[@Song Yikun](https://github.com/Shadowsong27):
+* Write "Introduction" of this wiki
+
 # Week 2
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Set up of backend server using Expressjs [commit](https://github.com/nus-mtp/movie-pigeon/commit/def98c585343d103d794b5499216c02b029f540f) and Implement user registration and login function [commit](https://github.com/nus-mtp/movie-pigeon/commit/423587d5b330cff61a1876395f4256069fa2d159).
 * Edit user requirements according to the feedback from Prof.
 
+###[@Song Yikun](https://github.com/Shadowsong27):
+* Selection of movie database and initial api calling test
+* Selection of movie rating websites
+
 # Week 3
+###[@Song Yikun](https://github.com/Shadowsong27):
+* ER diagram
+* Architecture diagram
