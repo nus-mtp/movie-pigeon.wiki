@@ -2,6 +2,7 @@
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Research on reviews of similar movie app(data saved in gdoc).
 * Consolidate and write the draft of user requirements.
+
 ###[@Sheng Xuan](https://github.com/Sheng-Xuan):
 * Consolidate and write the draft of user requirements.
 
