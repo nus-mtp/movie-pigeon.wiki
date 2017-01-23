@@ -33,6 +33,8 @@
 - The app should have a UI to fit the fixed screen resolution of 480x800 hdpi.
 - The app should not occupy more than 100Mb of RAM when running on large data size.
 - The algorithm should be iable to calculate the recommended movies in a relative short time when the data size grows big(>1GB).
+- The app should update the information of movies in cinema for every hour.
+- The server should able to handle at least 1000 user requests simultaneously when user size grows large.
 
 
 #Abuser stories and Misuse cases
@@ -41,3 +43,4 @@
 - As a hacker, I want to edit the user's ratings by sending fake request to the server.
 - As a hacker, I want to perform unexpected transactions on the server with CSRF attack.
 - As a hacker, I want to steal the database data through account enumeration attack.
+- As a hacker, I want to break the server by spamming the server with many requests and data.
