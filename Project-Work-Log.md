@@ -33,3 +33,4 @@
 
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Use OAuth2.0 for authentication. [commit](https://github.com/nus-mtp/movie-pigeon/commit/82267f9624e2b4e11d0a47886d2aadd46177cffa)
+* Edit user requirements according to the feedback.
