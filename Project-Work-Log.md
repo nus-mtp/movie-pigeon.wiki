@@ -29,7 +29,7 @@
 # Week 3
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * [ER diagram](https://drive.google.com/open?id=0B7Mw7ffWGkUpdFVSNUg2bjV0WEU)
-* [Architecture diagram]https://drive.google.com/open?id=0B7Mw7ffWGkUpdW00NDJGeno2LWM
+* [Architecture diagram](https://drive.google.com/open?id=0B7Mw7ffWGkUpdW00NDJGeno2LWM)
 
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Use OAuth2.0 for authentication. [commit](https://github.com/nus-mtp/movie-pigeon/commit/82267f9624e2b4e11d0a47886d2aadd46177cffa)
