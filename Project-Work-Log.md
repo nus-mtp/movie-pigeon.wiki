@@ -9,6 +9,9 @@
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Write "Introduction" of this wiki
 
+###[@Guo Mingxuan](https://github.com/Carl26):
+* Design user flow diagram
+
 # Week 2
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Set up of backend server using Expressjs [commit](https://github.com/nus-mtp/movie-pigeon/commit/def98c585343d103d794b5499216c02b029f540f) and Implement user registration and login function [commit](https://github.com/nus-mtp/movie-pigeon/commit/423587d5b330cff61a1876395f4256069fa2d159).
@@ -17,6 +20,11 @@
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Selection of movie database and initial api calling test
 * Selection of movie rating websites
+
+###[@Guo Mingxuan](https://github.com/Carl26):
+* Design android side architecture and refine user flow diagram
+* Design basic user interface
+* Basic implementation of android-side login function. [commit](https://github.com/nus-mtp/movie-pigeon/commit/c79281ad8f92260642a8a70a2140e511118311f6)
 
 # Week 3
 ###[@Song Yikun](https://github.com/Shadowsong27):
