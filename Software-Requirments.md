@@ -32,6 +32,7 @@
 - As a user, I want to have different coloured theme(eg.dark/light) so that I can use different theme in different situation.
 - As a user, I want to have my data and ratings stored in the cloud so that I can synchronise my movie ratings on different Android devices.
 - The system should check standard headers to verify the request is same origin and check CSRF token to prevent CSRF attack.
+- The system should be able to resend request when calling of API fails or server is down.
 
 #Non-Functional Requirements 
 - The app should have low response time(<3000ms) for searching a movie.
