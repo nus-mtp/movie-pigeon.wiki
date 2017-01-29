@@ -37,6 +37,7 @@
 28. The app should update the information of movies in cinema for every hour.
 29. The server should able to handle at least 1000 user requests simultaneously when user size grows large.
 30. The system should be able to resend request when calling of API fails or server is down.
+31. The system should create a new user with a magic token provided in the request to prevent robot from spamming the server by registering too many users.
 
 ##Security
 31. The system should have verification code to prevent robot from trying all password by brute force.
