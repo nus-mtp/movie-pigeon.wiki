@@ -27,6 +27,9 @@
 * Design basic user interface
 * Basic implementation of android-side login function. [commit](https://github.com/nus-mtp/movie-pigeon/commit/c79281ad8f92260642a8a70a2140e511118311f6)
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Construct prototype of component diagram.
+
 # Week 3
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * [ER diagram](https://drive.google.com/open?id=0B7Mw7ffWGkUpdFVSNUg2bjV0WEU)
@@ -37,6 +40,9 @@
 * Edit user requirements according to the feedback.
 * Update component diagram.
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Improve user flow diagram and design movie page in detail.
+* Update component diagram.
 # Week 4
 
 # Week 5
