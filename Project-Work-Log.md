@@ -43,6 +43,7 @@
 ###[@Sheng Xuan](https://github.com/Sheng-Xuan):
 * Improve user flow diagram and design movie page in detail.
 * Update component diagram.
+
 # Week 4
 
 # Week 5
