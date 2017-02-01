@@ -48,7 +48,7 @@
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Movie data extractor prototype, it will function upon manual execution
 * Movie data extractor prototype testing, including data validation and exception handling in scripts
-
+* Set up cloud server and database
 
 # Week 5
 
