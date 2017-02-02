@@ -45,7 +45,7 @@
 * Update component diagram.
 
 ###[@Guo Mingxuan](https://github.com/Carl26):
-* Refine user flow diagram
+* Refine user flow diagram(https://drive.google.com/file/d/0B5szIZhbuKHIOEdzdFhCR1QzaXM/view?usp=sharing)
 
 # Week 4
 ###[@Song Yikun](https://github.com/Shadowsong27):
