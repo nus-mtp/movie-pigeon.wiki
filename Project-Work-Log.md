@@ -44,11 +44,17 @@
 * Improve user flow diagram and design movie page in detail.
 * Update component diagram.
 
+###[@Guo Mingxuan](https://github.com/Carl26):
+* Refine user flow diagram
+
 # Week 4
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Movie data extractor prototype, it will function upon manual execution
 * Movie data extractor prototype testing, including data validation and exception handling in scripts
 * Set up cloud server and database
+
+###[@Guo Mingxuan](https://github.com/Carl26):
+* Android sign-in and registration prototype. [commit](https://github.com/nus-mtp/movie-pigeon/commit/cad6f51d88960d227995cf57bf81e56d221116ca)
 
 # Week 5
 
