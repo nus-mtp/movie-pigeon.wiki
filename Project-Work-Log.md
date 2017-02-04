@@ -56,6 +56,12 @@
 ###[@Guo Mingxuan](https://github.com/Carl26):
 * Android sign-in and registration prototype. [commit](https://github.com/nus-mtp/movie-pigeon/commit/cad6f51d88960d227995cf57bf81e56d221116ca)
 
+###[@Song Zhiwen](https://github.com/zzzzwen):
+* Update component diagrams and user requirement
+* Set up Travis CI for backend
+* Add relevant ORM model according to ER diagram. [commit](https://github.com/nus-mtp/movie-pigeon-server/pull/26/commits/2f52179bc285ca0eff9116e4c3022295e3b40b01)
+* Write test for user model and client model. [commit](https://github.com/nus-mtp/movie-pigeon-server/pull/26/commits/3ee440bdbc10b4615881570329223ae0bb4acbe5)
+
 # Week 5
 
 # Week 6
