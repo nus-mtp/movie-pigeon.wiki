@@ -62,6 +62,10 @@
 * Add relevant ORM model according to ER diagram. [commit](https://github.com/nus-mtp/movie-pigeon-server/pull/26/commits/2f52179bc285ca0eff9116e4c3022295e3b40b01)
 * Write test for user model and client model. [commit](https://github.com/nus-mtp/movie-pigeon-server/pull/26/commits/3ee440bdbc10b4615881570329223ae0bb4acbe5)
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Update component diagram.
+* Code Android movie list fragment and movie detail page fragment.
+
 # Week 5
 
 # Week 6
