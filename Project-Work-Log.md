@@ -69,6 +69,7 @@
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Movie rating extractor for imdb, douban and trakt tv
 * Movie showing extractor
+* Logging system setup, initial stage for email logging notification
 
 
 # Week 6
