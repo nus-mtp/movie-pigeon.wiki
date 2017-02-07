@@ -66,6 +66,10 @@
 * Code Android movie list fragment and movie detail page fragment.
 
 # Week 5
+###[@Song Yikun](https://github.com/Shadowsong27):
+* Movie rating extractor for imdb, doubt and trakt tv
+* Movie showing extractor
+
 
 # Week 6
 
