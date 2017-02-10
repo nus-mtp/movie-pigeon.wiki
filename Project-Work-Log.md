@@ -70,6 +70,7 @@
 * Movie rating extractor for imdb, douban and trakt.tv [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/d1279dfeb306670ef38b07c4f7ee11c5b6c1ebde)
 * Movie showing extractor
 * Logging system setup, initial stage for email logging notification [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/b4f07a3278f5f12bfc7112327102aecbb541df57)
+* Set up testing framework, unit testing extractors
 
 ###[@Sheng Xuan](https://github.com/Sheng-Xuan):
 * Code Android search page fragment [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/6301fc3f3629661f022ddaa6aac7be5d6d2580c1)
