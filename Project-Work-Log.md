@@ -76,6 +76,11 @@
 * Code Android search page fragment [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/6301fc3f3629661f022ddaa6aac7be5d6d2580c1)
 * Code Android Home page activity framework [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/0ff319f285241a9144b22df05e0ca284df76292b)
 
+###[@Song Zhiwen](https://github.com/zzzzwen):
+* Set up and deploy backend server to DigitalOcean
+* Add feature for rating movies and update ratings, pull request created. [PR](https://github.com/nus-mtp/movie-pigeon-server/pull/30)
+* Add feature for edit user's password or username, pull request created. [PR](https://github.com/nus-mtp/movie-pigeon-server/pull/32/files)
+* Code style refinement. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/48f40c10fb0e6e131225d1bc9772522106cb2741) and [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/51a03af880a39e4c64cee33716d2d046b6d5baf0)
 
 # Week 6
 
