@@ -68,7 +68,6 @@
 # Week 5
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Movie rating extractor for imdb, douban and trakt.tv [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/d1279dfeb306670ef38b07c4f7ee11c5b6c1ebde)
-* Movie showing extractor
 * Logging system setup, initial stage for email logging notification [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/b4f07a3278f5f12bfc7112327102aecbb541df57)
 * Set up testing framework, unit testing extractors
 
@@ -83,5 +82,8 @@
 * Code style refinement. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/48f40c10fb0e6e131225d1bc9772522106cb2741) and [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/51a03af880a39e4c64cee33716d2d046b6d5baf0)
 
 # Week 6
+###[@Song Yikun](https://github.com/Shadowsong27):
+* Movie showing extractor
+* Movie data extractor unit testing
 
 # Week 7
