@@ -87,10 +87,20 @@
 * Movie data extractor testing done, waiting to be deployed
 * Movie rating extractor testing done, waiting to be deployed
 
+###[@Song Zhiwen](https://github.com/zzzzwen):
+* Add test for getting movies. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/892e79b83c6008c735733317c1722074d07c1c06)
+* Add test for rating movies and update ratings. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/93042b1c36ff68dae771ae5d56f2442a1adc74ae)
+* Add test for bookmark controllers. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/c8e25ff99a3ef3f1506029966df58c9f2722abd2)
+
+
 # Recess Week
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * Movie showing extractor implementation
 * (Movie showing extractor testing done, waiting to be deployed)
+
+###[@Song Zhiwen](https://github.com/zzzzwen):
+* Read on relevant third party movie websites to extract user ratings
+* Read on SSL to create save https connection
 
 # Week 7
 
