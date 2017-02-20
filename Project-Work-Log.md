@@ -92,6 +92,12 @@
 * Add test for rating movies and update ratings. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/93042b1c36ff68dae771ae5d56f2442a1adc74ae)
 * Add test for bookmark controllers. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/c8e25ff99a3ef3f1506029966df58c9f2722abd2)
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Create new start page for Android app, consisting home page and me page.[commit](https://github.com/nus-mtp/movie-pigeon-android/commit/7ff288ec178a6396a037fb26121b17bee07c6b51)
+* Add rate, bookmark buttons and public ratings in movie page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/3bb1c9c923086521edd01281fb853810266d2f47)
+* Implement offset and limit in search movie, and scroll down to load more in the movie list.
+* Improve usability of UI: add loading image when load a poster.
+
 
 # Recess Week
 ###[@Song Yikun](https://github.com/Shadowsong27):
