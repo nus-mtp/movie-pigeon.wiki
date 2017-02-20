@@ -83,7 +83,14 @@
 
 # Week 6
 ###[@Song Yikun](https://github.com/Shadowsong27):
-* Movie showing extractor
-* Movie data extractor unit testing
+* Major change in extractor structure, less coupling
+* Movie data extractor testing done, waiting to be deployed
+* Movie rating extractor testing done, waiting to be deployed
+
+# Recess Week
+###[@Song Yikun](https://github.com/Shadowsong27):
+* Movie showing extractor implementation
+* (Movie showing extractor testing done, waiting to be deployed)
 
 # Week 7
+
