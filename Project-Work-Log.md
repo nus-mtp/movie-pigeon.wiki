@@ -107,6 +107,9 @@
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Read on relevant third party movie websites to extract user ratings
 * Read on SSL to create save https connection
+* Add api for trakt TV user rating extraction. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/fdfabc4b7116e54215dcd9146afceec894277d0b)
+* Add api for reseting passwrod through email. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/b1f4eb1df3a98df04f102f4a8250d362f494d7e8)
+* Add backend logging service to automatically send server logs to email and flush the logs everyday. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/56ca26210e53c47fcb26a8d31ef2c8ae8596389f) and [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/60404582689864f49cfc879e541f15e3c963a5e1)
 
 # Week 7
 
