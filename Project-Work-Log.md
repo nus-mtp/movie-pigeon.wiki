@@ -111,5 +111,10 @@
 * Add api for reseting passwrod through email. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/b1f4eb1df3a98df04f102f4a8250d362f494d7e8)
 * Add backend logging service to automatically send server logs to email and flush the logs everyday. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/56ca26210e53c47fcb26a8d31ef2c8ae8596389f) and [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/60404582689864f49cfc879e541f15e3c963a5e1)
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Redo UI of rating bar and bookmark button according to feedback from prof and teammates.[commit](https://github.com/nus-mtp/movie-pigeon-android/commit/a0c22b5a25ec4a27548f9d5ddb7a68d601ecda3d)
+* Add EventBus dependency, to instantly update the data in the local movie list. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/15e9d142658cbe1521660678067a3ec2d2e51f42)
+* Update the design of signin page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/ddbada13a27c034316fb3abec13a8147b953abde)
+
 # Week 7
 
