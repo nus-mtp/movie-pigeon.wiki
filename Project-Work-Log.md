@@ -117,4 +117,9 @@
 * Update the design of signin page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/ddbada13a27c034316fb3abec13a8147b953abde)
 
 # Week 7
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* PR:[Link](https://github.com/nus-mtp/movie-pigeon-android/pull/6)
+* Add Showing Page.
+* Set cache on movie posters.
+* Add back button on the toolbar.
 
