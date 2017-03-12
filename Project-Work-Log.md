@@ -122,14 +122,15 @@
 * Add Showing Page.
 * Set cache on movie posters.
 * Add back button on the toolbar.
+
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Add logging via email when error occurs in server. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/69f3696720d3e5d1b253897f231fb465bf94ba20)
 * Add api for cinema and now showing movie. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/47113d1f5e5e44e852ee932a2f38d66df2606e95)
 * Major code refactoring to remove direct call of orm from controllers.
 * Add test cases for edit user credentials. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/2bd985a6c6837502d2db72181e605706c1fae4bf)
+
+# Week 8
 ###[@Song Zhiwen](https://github.com/zzzzwen):
 * Refine search logic. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/2b66b19f7944cd0e77e2f079fb8b1eda36508cbc)
 * Add search for now showing movie. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/58a461b20c061050d3c0d6f791b7f8496191f07c)
 * Add test cases. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/80d3fabbd5668ab6dbf49c214b31892fee46266b)
-
-# Week 8
