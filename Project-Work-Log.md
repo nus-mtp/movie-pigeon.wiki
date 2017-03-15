@@ -134,3 +134,13 @@
 * Refine search logic. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/2b66b19f7944cd0e77e2f079fb8b1eda36508cbc)
 * Add search for now showing movie. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/58a461b20c061050d3c0d6f791b7f8496191f07c)
 * Add test cases. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/80d3fabbd5668ab6dbf49c214b31892fee46266b)
+
+###[@Song Yikun](https://github.com/Shadowsong27):
+* code structure refactoring
+
+# Week 9
+###[@Song Yikun](https://github.com/Shadowsong27):
+* code structure refactoring complete
+* multi-thread wrapper for movie rating
+* bug-fixing for cinema schedule
+* recommendation algo design
