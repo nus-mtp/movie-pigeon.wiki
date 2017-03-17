@@ -138,6 +138,12 @@
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * code structure refactoring
 
+###[@Sheng Xuan](https://github.com/Sheng-Xuan):
+* PR:[Link](https://github.com/nus-mtp/movie-pigeon-android/pull/8)
+* Add now showing movies on home page.
+* Add recommendations on home page.(wait for backend support)
+* Fix a display bug.
+
 # Week 9
 ###[@Song Yikun](https://github.com/Shadowsong27):
 * code structure refactoring complete
