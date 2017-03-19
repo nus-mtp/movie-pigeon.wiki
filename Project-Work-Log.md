@@ -160,3 +160,11 @@
 * Refactor code. [Example commit](https://github.com/nus-mtp/movie-pigeon-server/commit/69688d6c652e5a4c05ea9f4f00247577fc0b6de2)
 * Sort movie schedule for frontend use. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/e9ac09c61532cb479871468e0ae4a20fc37770e1)
 * Add LICENSE, update README and package.json
+
+### [@Sheng Xuan](https://github.com/Sheng-Xuan):
+* PR:[Link](https://github.com/nus-mtp/movie-pigeon-android/pull/12)
+* Add schedule page of a selected now showing movie.
+* Add more loading dialog where is necessary
+* Disable some buttons when http requests are processing.
+* Add tests to two activities.
+* Fix some bugs.
