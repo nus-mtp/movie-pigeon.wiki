@@ -150,3 +150,11 @@
 * multi-thread wrapper for movie rating
 * bug-fixing for cinema schedule
 * recommendation algo design
+
+### [@Song Zhiwen](https://github.com/zzzzwen):
+* Add extractor for user ratings from TMDb website. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/e7c95033609d6ae628c78fd505b6c3fa2387e6f5)
+* Add test cases. 
+* Refine search logic to reduce searching delay from 9s to 1.5s. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/5d4a9fca719062423de1a9805d3c236286da8482)
+* Refactor code. [Example commit](https://github.com/nus-mtp/movie-pigeon-server/commit/69688d6c652e5a4c05ea9f4f00247577fc0b6de2)
+* Sort movie schedule for frontend use. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/e9ac09c61532cb479871468e0ae4a20fc37770e1)
+* Add LICENSE, update README and package.json
