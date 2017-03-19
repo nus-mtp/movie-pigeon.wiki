@@ -149,7 +149,9 @@
 * code structure refactoring complete
 * multi-thread wrapper for movie rating
 * bug-fixing for cinema schedule
-* recommendation algo design
+* recommendation algo design (half prototype, scales done)
+* refactoring of matcher module, adding tests to CI
+* refactoring of public_data module, adding tests to CI
 
 ### [@Song Zhiwen](https://github.com/zzzzwen):
 * Add extractor for user ratings from TMDb website. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/e7c95033609d6ae628c78fd505b6c3fa2387e6f5)
