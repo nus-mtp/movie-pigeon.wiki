@@ -1,5 +1,5 @@
-#Functional Requirements
-##Account related:
+# Functional Requirements
+## Account related:
 1. As a new user, I want to create an account so that I can login to the app. 
 2. As a registered user, I want to login to relevant third party movie websites so that I can authorise and pull my rating data from those websites to enable the app to recommend movies to me.
 3. As a user, I want to edit my name/password so that I can update my account information.
@@ -7,7 +7,7 @@
 5. As a user, I want to logout so that I can switch to another account.
 6. As a user, I want to find out my password so that I can log in if I forgot my password.
 
-##Movie related:
+## Movie related:
 7. As a user, I want to view the most popular movies from movie rating websites so that I can follow the trend of popular movies.
 8. As a user, I want to rate the movies that I have watched so that I can build my own scale of movie.
 9. As a user, I want to view my rating history so that I can edit my ratings.
@@ -21,14 +21,14 @@
 17. As a user, I want to view the current showing movie and their expected satisfaction for me so that I can decide which movie to watch with no prior knowledge about the movie.
 18. As a user, I want to select a specific cinema in Singapore and view the 'Now Showing' movies so that I can have a reference of what to watch in that cinema.
 
-##Setting related:
+## Setting related:
 19. As a user, I want to check if there is update version of the app so that I can download and install the new version.
 20. As a user, I want to clear the local cache so that I can free up some space.
 21. As a user, I want to have different coloured theme(eg.dark/light) so that I can use different theme in different situation.
 22. As a user, I want to have my data and ratings stored in the cloud so that I can synchronise my movie ratings on different Android devices.
 
-#Non-Functional Requirements 
-##General
+# Non-Functional Requirements 
+## General
 23. The app should have low response time(<3000ms) for searching a movie.
 24. The app should be able to run on Android OS for versions not earlier than KitKat 19.
 25. The app should have a UI to fit the fixed screen resolution of 480x800 hdpi.
@@ -39,13 +39,13 @@
 30. The system should be able to resend request when calling of API fails or server is down.
 31. The system should create a new user with a magic token provided in the request to prevent robot from spamming the server by registering too many users.
 
-##Security
+## Security
 31. The system should have verification code to prevent robot from trying all password by brute force.
 32. The system should use salt and hash before storing the user credentials and have a delay on each unauthenticated request to prevent account enumeration.
 33. The system should include the token or session code for every request sent to the backend server to ensure the authentication and authorisation.
 34. The system should send the request through https protocol for secure communication. 
 
-#Abuser stories and Misuse cases
+# Abuser stories and Misuse cases
 1. As a hacker, I want to login to other's account by trying all possible passwords so that I can steal the information. (Countered by Security #1).
 2. As a hacker, I want to edit the user's username, password or ratings without logging in into the server through fake request. (Countered by Security #3)
 3. As a hacker, I want to perform unexpected transactions on the server with CSRF attack. (Countered by Security #3)
