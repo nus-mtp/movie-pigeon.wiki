@@ -173,3 +173,4 @@
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * allow the extraction of cinema coordinates
 * remove movies with 'Short' type from database
+* optimised cinema schedule logic
