@@ -8,7 +8,7 @@
 6. As a user, I want to find out my password so that I can log in if I forgot my password.
 
 ## Movie related:
-7. As a user, I want to view the most popular movies from movie rating websites so that I can follow the trend of popular movies.
+7. As a user, I want to view the popular now showing movies from movie websites so that I can follow the trend of popular movies.
 8. As a user, I want to rate the movies that I have watched so that I can build my own scale of movie.
 9. As a user, I want to view my rating history so that I can edit my ratings.
 10. As a user, I want to delete/edit my rating so that I can update my rating information.
