@@ -168,3 +168,8 @@
 * Disable some buttons when http requests are processing.
 * Add tests to two activities.
 * Fix some bugs.
+
+# Week 10
+### [@Song Yikun](https://github.com/Shadowsong27):
+* allow the extraction of cinema coordinates
+* remove movies with 'Short' type from database
