@@ -175,3 +175,7 @@
 * remove movies with 'Short' type from database
 * optimised cinema schedule logic
 * complete recommendation logic
+
+# Week 11
+### [@Song Yikun](https://github.com/Shadowsong27):
+* Project pages touch up
