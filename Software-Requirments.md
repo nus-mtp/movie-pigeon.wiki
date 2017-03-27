@@ -1,15 +1,15 @@
 # Functional Requirements
 ## Account related:
-1. As a new user, I want to create an account so that I can login to the app. 
+1. As a new user, I want to create an account with my email, username and password.
 2. As a registered user, I want to login to relevant third party movie websites so that I can authorise and pull my rating data from those websites to enable the app to recommend movies to me.
-3. As a user, I want to edit my name/password so that I can update my account information.
+3. As a user, I want to edit my username/password of my account in this app so that I can update my account information.
 4. As a user, I want to keep my account logged in so that I don’t need to login every time when launching the app.
-5. As a user, I want to logout so that I can switch to another account.
-6. As a user, I want to find out my password so that I can log in if I forgot my password.
+5. As a user, I want to logout so that the app can be logged in with another account.
+6. As a user, I want to reset my password if I forgot or lost my password accidentally.
 
 ## Movie related:
 7. As a user, I want to view the popular now showing movies from movie websites so that I can follow the trend of popular movies.
-8. As a user, I want to rate the movies that I have watched so that I can build my own scale of movie.
+8. As a user, I want to rate the movies that I have watched so that the app can recommend movies for me based on my ratings.
 9. As a user, I want to view my rating history so that I can edit my ratings.
 10. As a user, I want to delete/edit my rating so that I can update my rating information.
 11. As a user, I want to bookmark some movies so that I can get back to them in a later time.
@@ -17,15 +17,15 @@
 13. As a user, I want to view all my bookmarked movies so that I know what movies can be watched next.
 14. As a user, I want to view the details of movies when I click into the page of the movie.
 15. As a user, I want to search for a particular movie so that I can get into the page of the movie.
-16. As a user, I want to have some recommended movies which I may like so that I can watch them when I am free.
-17. As a user, I want to view the current showing movie and their expected satisfaction for me so that I can decide which movie to watch with no prior knowledge about the movie.
+16. As a user, I want to view recommended movies which I may like but have not watched so that I can watch them when I am free.
+17. As a user, I want to view recommended movies that are currently showing in cinema so that I can decide which movie to watch with no prior knowledge about the movie when I'm in the cinema.
 18. As a user, I want to select a specific cinema in Singapore and view the 'Now Showing' movies so that I can have a reference of what to watch in that cinema.
 
 ## Setting related:
 19. As a user, I want to check if there is update version of the app so that I can download and install the new version.
 20. As a user, I want to clear the local cache so that I can free up some space.
 21. As a user, I want to have different coloured theme(eg.dark/light) so that I can use different theme in different situation.
-22. As a user, I want to have my data and ratings stored in the cloud so that I can synchronise my movie ratings on different Android devices.
+22. As a user, I want to have the option to choose to synchronise my data with the cloud database.
 
 # Non-Functional Requirements 
 ## General
@@ -40,10 +40,11 @@
 31. The system should create a new user with a magic token provided in the request to prevent robot from spamming the server by registering too many users.
 
 ## Security
-31. The system should have verification code to prevent robot from trying all password by brute force.
-32. The system should use salt and hash before storing the user credentials and have a delay on each unauthenticated request to prevent account enumeration.
+31. The system should have CAPTCHA or relevant system to prevent robot from trying all password by brute force.
+32. The system should use salt and hash before storing the user credentials.
 33. The system should include the token or session code for every request sent to the backend server to ensure the authentication and authorisation.
 34. The system should send the request through https protocol for secure communication. 
+35. The system should have a delay on each unauthenticated request to prevent account enumeration.
 
 # Abuser stories and Misuse cases
 1. As a hacker, I want to login to other's account by trying all possible passwords so that I can steal the information. (Countered by Security #1).
