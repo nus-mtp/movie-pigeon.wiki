@@ -1,20 +1,30 @@
 [Home][home]
 1. [Introduction][intro] 
 2. [Team Information][teamInfo] 
+
 	2.1 [Team Details][teamDetails]
+
 	2.2 [Project Worklog][worklog]
 3. [Problem Description][problem] 
 4. [Requirement Gathering][research]
 5. [Software Requirements][requirements]
 6. [Software Design][design]  
 5. [Evaluation][evaluation]   
+ 
     5.1 [Usability][usability]
-		5.1.1 [Heuristics Evaluation][heuristic]
-		5.1.2 [System Usability Scale][sus]
-		5.1.3 [Think Aloud Protocol][thinkaloud]
-	5.2 [Efficiency][efficiency]
-	5.3 [Robustness][robustness]
+
+      * [Heuristics Evaluation][heuristic]
+
+      * [System Usability Scale][sus]
+
+      * [Think Aloud Protocol][thinkaloud]
+
+    5.2 [Efficiency][efficiency]
+
+    5.3 [Robustness][robustness]
+
 	5.4 [Security][security]
+
 6. [Conclusion][conclusion]
 	
 [home]: https://github.com/nus-mtp/movie-pigeon/wiki
