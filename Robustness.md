@@ -7,3 +7,7 @@ Recognising the hardware difference between local device and remote server, the 
 To see a direct and clearer difference, it is necessary to test on the server with the same condition as on the local device. 50 concurrent users are definitely overloading the server and it drives the CPU usage for the server to around 100% for the entire testing with an average 34s per request as a result. A benchmark of 1000 requests with 1 concurrent user is also conducted. The result shows that the average for 1 user is about 800ms. The time for 1 user is still reasonable but for 50 concurrent users the result becomes too large in number.
 
 In conclusion, due to the budget limit, the hardware on the remote server can only support a small number of concurrent users sending request.
+
+
+#### For detailed test queries and result data:
+https://drive.google.com/open?id=1O_VbaPkt7Z2i3sOG5KC4Vus3VOm1k72dC4Po_JrwnPQ
