@@ -1,1 +1,3 @@
-content
+This is a project under NUS [CS3283/4 Media Technology Projects (MTP)](https://nus-mtp.github.io/1617/) with a team comprise of [Guo Mingxuan](https://github.com/Carl26), [Sheng Xuan](https://github.com/Sheng-Xuan), [Song Zhiwen](https://github.com/zzzzwen) and [Song Yikun](https://github.com/Shadowsong27). 
+
+This project aims to build a movie recommendation Android app. The original idea of this app is credited to [Song Yikun](https://github.com/Shadowsong27) who wants to have a personalised movie app.
