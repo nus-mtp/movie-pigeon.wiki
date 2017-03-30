@@ -9,13 +9,13 @@
 ### Skills set:
 
 
-## Name:
+## Name: Song Yikun
 
 (Photo)
 
-### In charge of: 
+### In charge of: Data Retrieval, Recommendation, Database Design
 
-### Skills set:
+### Skills set: 
 
 
 ## Name:
