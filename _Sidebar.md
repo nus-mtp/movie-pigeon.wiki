@@ -21,6 +21,10 @@
 
     5.2 [Efficiency][efficiency]
 
+      * [Search Logic][searchlogic]
+
+      * [Recommendation Algorithm][recomalgo]
+
     5.3 [Robustness][robustness]
 
 	5.4 [Security][security]
@@ -42,6 +46,8 @@
 [sus]: https://github.com/nus-mtp/movie-pigeon/wiki/System-Usability-Scale-(SUS)
 [thinkaloud]: https://github.com/nus-mtp/movie-pigeon/wiki/Think-Aloud-Protocol
 [efficiency]: https://github.com/nus-mtp/movie-pigeon/wiki/Efficiency
+[searchlogic]: https://github.com/nus-mtp/movie-pigeon/wiki/Search-Logic
+[recomalgo]: https://github.com/nus-mtp/movie-pigeon/wiki/Recommendation-Algorithm
 [robustness]: https://github.com/nus-mtp/movie-pigeon/wiki/Robustness
 [security]: https://github.com/nus-mtp/movie-pigeon/wiki/Security
 [conclusion]: https://github.com/nus-mtp/movie-pigeon/wiki/Conclusion
