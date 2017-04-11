@@ -1,8 +1,6 @@
 # Team members' information:
 
-## Name:
-
-(Photo)
+## Name: Guo Mingxuan
 
 ### In charge of: 
 
@@ -11,25 +9,19 @@
 
 ## Name: Song Yikun
 
-(Photo)
-
 ### In charge of: Data Retrieval, Recommendation, Database Design
 
 ### Skills set: 
 
 
-## Name:
+## Name: Song Zhiwen
 
-(Photo)
+### In charge of: Backend server, Restful api, documentation
 
-### In charge of: 
-
-### Skills set:
+### Skills set: Nodejs, Expressjs, Oauth
 
 
 ## Name:
-
-(Photo)
 
 ### In charge of: 
 
