@@ -179,3 +179,15 @@
 # Week 11
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Project pages touch up
+* automation script for recommendation
+
+# Week 12
+### [@Song Yikun](https://github.com/Shadowsong27):
+* Sparse matrix implemented for recommendation
+* new logic for gv, shaw schedules
+
+# Week 13
+### [@Song Yikun](https://github.com/Shadowsong27):
+* report
+* final code refactoring
+* think aloud interview
