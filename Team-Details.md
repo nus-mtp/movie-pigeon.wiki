@@ -23,6 +23,6 @@
 
 ## Name: Sheng Xuan
 
-### In charge of: 
+### In charge of: Front-end Development, Promotional Materials
 
-### Skills set:
+### Skills set: Java
