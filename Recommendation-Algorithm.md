@@ -7,6 +7,13 @@ Our recommendation algorithm comprises of three steps:
 The latter two steps are very time consuming and take up most of the time of the recommending process for each user. Thus, the process must be optimised.
 
 ## Algorithm Description
+### Seeding
+During the seeding step, we select all the movies that are rated above 8 points by user. These movies are considered user's favourite movies, and we use these movies as the starting point to generate a pool of similar movies for further selection.
+
+### Associating
+To create a pool of similar movies, 
+
+### Fitting
 
 ## Current Solutions
 
