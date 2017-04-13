@@ -1,6 +1,6 @@
 ## Usability Heuristics Evaluation On Movie Pigeon
 #### For pictures and screens, please refer to:
-https://docs.google.com/document/d/1Q8IgkUVHPwP5_uvjlJBpNCb6z1I-lhM8FIZOv-ql-x0/edit?usp=sharing
+https://drive.google.com/open?id=1Q8IgkUVHPwP5_uvjlJBpNCb6z1I-lhM8FIZOv-ql-x0
 
 ### 1.	Visibility of system status
 The device should keep the user informed about all the processes and state changes through feedback and in a reasonable time.
