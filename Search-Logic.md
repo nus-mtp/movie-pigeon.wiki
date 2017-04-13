@@ -1,5 +1,5 @@
 ## Problem description:
-To enhance the effectiveness of searching movie by title feature, we have implemented conditional searching and sorting according to the relevance of the result. However, this introduces a significant processing delay in the backend server which has direct impact on the frontend displaying latency. Currently our database has over 400,000 movies stored and each searching query now takes quite a long time to be reflected on the screen. 
+To enhance the effectiveness of searching movie by title feature, we have implemented conditional searching and sorting according to the relevance of the result. However, this introduces a significant processing delay in the backend server which has direct impact on the frontend displaying latency. Currently our database has over 260,000 movies stored and each searching query now takes quite a long time to be reflected on the screen. 
 
 ## Investigating Methodology:
 By assessing the average time for sending a request to the remote server on DigitalOcean, we can therefore study which part of the searching logic results in the long delay. Using Postman, try the combination of conditional searching and sorting with and without indexing for around 10 times to see the approximate time range for the time delay.
