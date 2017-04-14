@@ -21,14 +21,14 @@ The first condition is to accommodate new movies and unpopular movies. They do n
 Using the three public ratings and user ratings, we are able to create a multi-linear regression model. With this model, given the three public ratings of an unwatched movie, we are able to predict the expected score for that particular user. 
 
 ### Performance
-A sequential process comprises of the above three steps takes roughly 5 mins to 6 mins per user. Upon examination, we discovered that most of the time was spent on the calculation of similarity. Thus, we decided to optimise the process using the following solution.
+A sequential process comprises of the above three steps takes roughly **5 mins to 6 mins per user**. Upon examination, we discovered that most of the time was spent on the calculation of similarity. Thus, we decided to optimise the process using the following solution.
 
 ## Current Solutions
 
 In order to reduce the amount of time spent calculating the similarity, we create a sparse matrix in database. A separate script will run continuously to calculate the similarities between user viewing histories and the entire movie databases, starting from the newest. 
 
 ### Performance
-After the implementation of the sparse matrix (caching calculation results), 3 seconds are used for each user at the current user base. However, we also discovered that, as the number of rows of the matrix increases, longer time is required to query the similarity value. After the number of rows increased from 1 million to 5 million, 2 extra seconds are observed, which could be critical if the number of users is large enough.
+After the implementation of the sparse matrix (caching calculation results), **3 seconds** are used for each user at the current user base. However, we also discovered that, as the number of rows of the matrix increases, longer time is required to query the similarity value. After the number of rows increased from 1 million to 5 million, **2 extra seconds are observed**, which could be critical if the number of users is large enough.
 
 This is inevitable if both of the size of user base and movie database are continuously growing, but the current solution is sufficient at this stage of deployment.  
 
