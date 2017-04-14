@@ -18,6 +18,8 @@
       * [System Usability Scale][sus]
 
       * [Think Aloud Protocol][thinkaloud]
+      
+      * [UI Improvements][UI]
 
     5.2 [Efficiency][efficiency]
 
@@ -51,3 +53,4 @@
 [robustness]: https://github.com/nus-mtp/movie-pigeon/wiki/Robustness
 [security]: https://github.com/nus-mtp/movie-pigeon/wiki/Security
 [conclusion]: https://github.com/nus-mtp/movie-pigeon/wiki/Conclusion
+[UI]: https://github.com/nus-mtp/movie-pigeon/wiki/UI-Improvements
