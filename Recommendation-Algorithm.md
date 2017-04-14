@@ -25,7 +25,6 @@ A sequential process comprises of the above three steps takes roughly 5 mins to 
 
 ## Current Solutions
 
-### Associating
 In order to reduce the amount of time spent calculating the similarity, we create a sparse matrix in database. A separate script will run continuously to calculate the similarities between user viewing histories and the entire movie databases, starting from the newest. 
 
 ### Performance
@@ -38,4 +37,4 @@ To increase the efficiency of this algorithm in the future, we could adopt the f
 
 * partition the sparse matrix into smaller trunks, based on the index of the movies, so we could locate the similar of two movies easily
 * run recommendation script concurrently based on the number of users, the average time of each loop should be kept under a certain threshold so the user would not have to wait for a lengthy amount of time
-* rating updates could also be run as a separate script, but this required the API support from various websites since it requires a constant data in flow.
+* rating updates could also be run as a separate script, but this required the API support from various websites since it requires a constant data inflow.
