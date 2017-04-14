@@ -31,7 +31,7 @@
 
 	5.4 [Security][security]
 
-6. [Conclusion][conclusion]
+6. [Future Development][future_development]
 	
 [home]: https://github.com/nus-mtp/movie-pigeon/wiki
 [intro]: https://github.com/nus-mtp/movie-pigeon/wiki/Introduction
@@ -52,5 +52,5 @@
 [recomalgo]: https://github.com/nus-mtp/movie-pigeon/wiki/Recommendation-Algorithm
 [robustness]: https://github.com/nus-mtp/movie-pigeon/wiki/Robustness
 [security]: https://github.com/nus-mtp/movie-pigeon/wiki/Security
-[Future Development]: https://github.com/nus-mtp/movie-pigeon/wiki/Future-Development
+[future_development]: https://github.com/nus-mtp/movie-pigeon/wiki/Future-Development
 [UI]: https://github.com/nus-mtp/movie-pigeon/wiki/UI-Improvements
