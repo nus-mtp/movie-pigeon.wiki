@@ -1,9 +1,9 @@
 ## Introduction
 As an observer, we need to make sure of the following:
 
-- That user realises that the interface, not they, are under scrutiny.
-- That the user should at all times comment verbally on his/her actions, intentions and thoughts.
-- Besides giving instructions for user to execute, we also need to explain the basic features and design of the app and provide necessary help when needed
+- That users realise that only the interface, but not them, are under scrutiny.
+- That users should at all times comment verbally on his/her actions, intentions and thoughts.
+- Besides giving instructions for users to execute, we also need to explain the basic features and design of the app and provide necessary help when needed
 
 
 ## Methodology: 
@@ -20,13 +20,13 @@ We will seek approval from our user to record audio during think aloud process. 
 ## Analysis of limitations in feedback
 
 ### UI
-Base on the feedback from think aloud session, we find out that there is room to improve on the UI. Most of the users reflected that the design of our UI is a bit simple or plain. Which can be better designed. On the other hand, due to the limited testing devices we have, it is hard for us to ensure that user has the same experience with devices that differs in screen size, OS version or default font/font-size. We will try to improve the UI based on the feedback, and ensure that user experience will not be affected by the difference among devices.
+Base on the feedback from think aloud session, we find out that there is still room to improve for the UI. Most of the users reflected that the design of our UI is a bit simple or plain, which can be better designed. On the other hand, due to the limited testing devices we have, it is hard for us to ensure that users have the same experience with devices that differs in screen size, OS version or default font/font-size. We will try to improve the UI based on the feedback, and ensure that user experience will not be affected by the difference among devices.
 
 ### Features
-There are also a noticeable amount of feedback requesting for more features relating to movies. 
-* Many users need movie ticket booking feature. We may simply provide the booking URL to the user, or even cooperate with cinema companies to have a build-in booking system. This will definitely the next step we are aiming for.
-* Navigation to the cinema feature is also a common voice. This can be done by direct the cinema information into Google Map app.
-* Some users also wish to watch movie trailers in the app. We will try to evaluate the resource usage of this feature before we decide whether to implement this feature.
+There is also a noticeable amount of feedback requesting for more features relating to movies. 
+- Many users mentioned that a movie ticket booking feature shall be integrated for better experience. What we may do in the future can be simply providing the booking URL to users, or even cooperating with cinema companies to have a build-in booking system. This will definitely be the next step we are aiming for.
+- Navigation to the cinema feature is also a common voice. This can be done by directing the cinema information into Google Map app.
+- Some users also wish to watch movie trailers in the app. We will try to evaluate the resource usage of this feature before we decide whether to implement this feature.
 
 #### Detailed transcript of raw data can be found here: 
 https://drive.google.com/open?id=16P3uQPyn00xi-Zis6qRrwXN4gtSPq-mUdKrvEvPadRA
