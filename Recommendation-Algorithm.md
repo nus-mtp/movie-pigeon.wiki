@@ -6,19 +6,19 @@ Our recommendation algorithm comprises of three steps:
 
 ## Algorithm Description
 ### Seeding
-During the seeding step, we select all the movies that are rated above 8 points by user. These movies are considered user's favourite movies, and we use these movies as the starting point to generate a pool of similar movies for further selection.
+During the seeding step, we select all the movies that are rated 8 points and above by the user. These movies are considered the user's favourite movies, and we use these movies as the starting point to generate a pool of similar movies for further selection.
 
 ### Associating
 To create a pool of similar movies, we need to first calculate the similarity between each movie. By assigning different weights to data fields such as actors, directors, genres and the length of runtime, we manage to calculate a numeric value that represents similarity, ranged between 0 and 1, thereby generating the similar movie pool based on certain threshold. In our case, we used 0.5 as an arbitrary start.
 
 ### Fitting
-The public ratings are updated based on the following condition.
+The public ratings are updated based on the following conditions.
 * If the vote count is smaller than 1000
-* If the last updated date is 2 days ago
+* If the last updated date is at least 2 days ago
 
-The first condition is to accommodate new movies and unpopular movies. They do not have a large viewer base, any new ratings might cause an observable change in the overall public ratings. The second condition is more than a routinely check for other movies, and it will only occur during the first loop of the entire process.
+The first condition is to accommodate new movies and unpopular movies. They do not have a large viewer base and thus any new ratings might cause an observable change in the overall public ratings. The second condition is more than a routinely check for other movies, and it will only occur during the first loop of the entire process.
 
-Using the three public ratings and user ratings, we are able to create a multi-linear regression model. With this model, given the three public ratings of an unwatched movie, we are able to predict the expected score for that particular user. 
+Using the three public ratings and user ratings, we are able to create a multi-linear regression model. With this model, given the three public ratings of an unwatched movie of a user, we are able to predict the expected score for that particular user. 
 
 ### Performance
 A sequential process comprises of the above three steps takes roughly **5 mins to 6 mins per user**. Upon examination, we discovered that most of the time was spent on the calculation of similarity. Thus, we decided to optimise the process using the following solution.
