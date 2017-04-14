@@ -202,6 +202,10 @@
 * Reworked now showing page to cinema page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/a52e4daf22f9711765813f756eed0023834378b3)
 * Added GPS implementation. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/04837b53f930b592afa64bc0a83adda173adb685)
 
+### [@Song Zhiwen](https://github.com/zzzzwen):
+* Start writing report draft
+* SUS and think aloud protocol data collection
+
 # Week 11
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Project pages touch up
@@ -211,13 +215,24 @@
 * Several fixes to GPS performance.
 * [PR](https://github.com/nus-mtp/movie-pigeon-android/pull/17)
 
+### [@Song Zhiwen](https://github.com/zzzzwen):
+* Add test coverage and write additional test cases to increase test coverage. [commit](https://github.com/nus-mtp/movie-pigeon/commit/37cdbcb571c7e1c208b0f1b8c518b1bfea1f5981)
+* Report writing
+
 # Week 12
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Sparse matrix implemented for recommendation
 * new logic for gv, shaw schedules
+
+### [@Song Zhiwen](https://github.com/zzzzwen):
+* Change Recommendation logic to have default recommendation
+* Report writing
 
 # Week 13
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * report
 * final code refactoring
 * think aloud interview
+
+### [@Song Zhiwen](https://github.com/zzzzwen):
+* Report writing
