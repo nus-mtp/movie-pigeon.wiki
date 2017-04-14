@@ -52,5 +52,5 @@
 [recomalgo]: https://github.com/nus-mtp/movie-pigeon/wiki/Recommendation-Algorithm
 [robustness]: https://github.com/nus-mtp/movie-pigeon/wiki/Robustness
 [security]: https://github.com/nus-mtp/movie-pigeon/wiki/Security
-[conclusion]: https://github.com/nus-mtp/movie-pigeon/wiki/Conclusion
+[Future Development]: https://github.com/nus-mtp/movie-pigeon/wiki/Future-Development
 [UI]: https://github.com/nus-mtp/movie-pigeon/wiki/UI-Improvements
