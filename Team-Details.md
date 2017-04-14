@@ -2,9 +2,9 @@
 
 ## Name: Guo Mingxuan
 
-### In charge of: 
+### In charge of: Frontend Development
 
-### Skills set:
+### Skills set: Java
 
 
 ## Name: Song Yikun
