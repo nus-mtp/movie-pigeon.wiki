@@ -225,7 +225,7 @@
 * new logic for gv, shaw schedules
 
 ### [@Song Zhiwen](https://github.com/zzzzwen):
-* Change Recommendation logic to have default recommendation
+* Change Recommendation logic to have default recommendation. [commit](https://github.com/nus-mtp/movie-pigeon/commit/1423d4296211966a17e5bbbc08b33f997f5d17e5)
 * Report writing
 
 # Week 13
