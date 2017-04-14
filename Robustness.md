@@ -1,4 +1,4 @@
-Stress tests are done using Apache Benchmark on both local server and remote server. Stress tests are done on the searching for movie by title api which is proven to be the bottleneck of the efficiency and the slowest request so far. It is important to recognise the difference in the hardware between the local device and the remote server on DigitalOcean. The local device has a memory of 8G and a 4 core CPU while the remote server has a memory of 512Mb and a 1 core CPU.
+Stress tests are done using Apache Benchmark on both local server and remote server. Searching for movie by title api is tested and is proven to be the bottleneck of the efficiency and the slowest request so far. It is important to recognise the difference in the hardware between the local device and the remote server on DigitalOcean. The local device has a memory of 8G and a 4 core CPU while the remote server has a memory of 512Mb and a 1 core CPU.
 
 The local device is tested with 1000 requests sent by 50 concurrent users at the same time. From the overall results, the average time for requests is around 578ms which is within a reasonable time range.
 
