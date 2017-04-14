@@ -1,4 +1,4 @@
-According to feedback from users and professor, UI of movie pigeon have improved during the development process. 
+According to feedback from the professor and other users, UI of movie pigeon have improved during the development process. 
 Here are some of the main improvements of UI. (Left: before, Right: After)
 
 ## 1. Reduce number of clicks in Cinema Page.<br />
