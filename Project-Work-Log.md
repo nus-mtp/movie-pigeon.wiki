@@ -206,6 +206,10 @@
 * Start writing report draft
 * SUS and think aloud protocol data collection
 
+### [@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Improve UI, and fix a bug in showtime display. [PR](https://github.com/nus-mtp/movie-pigeon-android/pull/16)
+* Design new logo.
+
 # Week 11
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Project pages touch up
@@ -219,6 +223,9 @@
 * Add test coverage and write additional test cases to increase test coverage. [commit](https://github.com/nus-mtp/movie-pigeon/commit/37cdbcb571c7e1c208b0f1b8c518b1bfea1f5981)
 * Report writing
 
+### [@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Improve UI, add more info in different list views. [PR](https://github.com/nus-mtp/movie-pigeon-android/pull/18)
+
 # Week 12
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Sparse matrix implemented for recommendation
@@ -228,6 +235,10 @@
 * Change Recommendation logic to have default recommendation. [commit](https://github.com/nus-mtp/movie-pigeon/commit/1423d4296211966a17e5bbbc08b33f997f5d17e5)
 * Report writing
 
+### [@Sheng Xuan](https://github.com/Sheng-Xuan):
+* Design poster for STEPS
+* Make promotional video [Youtube Link](https://www.youtube.com/watch?v=ZwJKVqJJMao)
+
 # Week 13
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * report
@@ -236,3 +247,8 @@
 
 ### [@Song Zhiwen](https://github.com/zzzzwen):
 * Report writing
+
+### [@Sheng Xuan](https://github.com/Sheng-Xuan):
+* SUS and think aloud protocol data collection
+* Front-end related report
+* Edit the promotional video
