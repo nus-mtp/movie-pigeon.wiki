@@ -1,12 +1,17 @@
 # Architecture Diagram
+You may open the images in a new window to have a better view.
+
 ![Archi Diagram](https://cloud.githubusercontent.com/assets/21164766/22597973/cce6dbd6-ea6c-11e6-88f5-4a5e3cdb5941.png)
 
 # Component Diagram
-![Component Diagram](https://cloud.githubusercontent.com/assets/21164766/22598012/ea31101c-ea6c-11e6-93c2-55d4eed2efd8.png)
+## Back-end
+![Component Diagram back-end](https://cloud.githubusercontent.com/assets/21164766/25036246/40303314-2125-11e7-972c-8f7f7038b1e4.png)
+
+## Front-end
+![Component Diagram front-end](https://cloud.githubusercontent.com/assets/21164766/25036247/4031c51c-2125-11e7-94a8-db9507618803.png)
 
 # ER Diagram
-![ER](https://cloud.githubusercontent.com/assets/21164766/22598013/ebeb84a0-ea6c-11e6-8b37-4564959c6818.png)
+![ER](https://cloud.githubusercontent.com/assets/21164766/25036249/40391c72-2125-11e7-80f1-7d2fab119d00.png)
 
 # User Logic Flow Diagram
-![logic flow](https://cloud.githubusercontent.com/assets/21164766/22598017/ef3a4d58-ea6c-11e6-8586-3f7d254e00c4.png)
-You may also have a preview of our UI design from this diagram. The detailed UI design will be updated soon.
+![logic flow](https://cloud.githubusercontent.com/assets/21164766/25036248/4037a7ca-2125-11e7-8937-4c97d168444f.png)
