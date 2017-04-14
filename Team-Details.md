@@ -11,7 +11,7 @@
 
 ### In charge of: Data Retrieval, Recommendation, Database Design
 
-### Skills set: 
+### Skills set: ETL, Python Science Libraries
 
 
 ## Name: Song Zhiwen
