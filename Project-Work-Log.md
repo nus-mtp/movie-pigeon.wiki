@@ -250,5 +250,5 @@
 
 ### [@Sheng Xuan](https://github.com/Sheng-Xuan):
 * SUS and think aloud protocol data collection
-* Front-end related report
+* Report
 * Edit the promotional video
