@@ -17,11 +17,16 @@ We will seek approval from our user to record audio during think aloud process. 
 - Useful because session can be recorded for later analysis
 - With the observers usual position beside the participant they may miss something
 
-## Analysis
+## Analysis of limitations in feedback
 
-Base on the feedbacks from think aloud session, we find out that there are still a lot of areas of improvements for the UI of our app. Most of the users talked about the fact that the design of our UI can be made more user friendly and more effectively. However, our improvement on UI design has been limited by the fact that Android devices have different performances.
+### UI
+Base on the feedback from think aloud session, we find out that there is room to improve on the UI. Most of the users reflected that the design of our UI is a bit simple or plain. Which can be better designed. On the other hand, due to the limited testing devices we have, it is hard for us to ensure that user has the same experience with devices that differs in screen size, OS version or default font/font-size. We will try to improve the UI based on the feedback, and ensure that user experience will not be affected by the difference among devices.
 
-There are also a noticeable amount of feedbacks requesting for more features relating to movies. Movie ticket booking and social community features are more commonly implemented for movie apps and they can be implemented in the future. An extension of our app to other websites, such as IMDB and Douban website for detailed movie information and movie cinema website for cinema location and seating plan, by adding external superlink to the websites can supplement the weakness of insufficient content in our app.
+### Features
+There are also a noticeable amount of feedback requesting for more features relating to movies. 
+* Many users need movie ticket booking feature. We may simply provide the booking URL to the user, or even cooperate with cinema companies to have a build-in booking system. This will definitely the next step we are aiming for.
+* Navigation to the cinema feature is also a common voice. This can be done by direct the cinema information into Google Map app.
+* Some users also wish to watch movie trailers in the app. We will try to evaluate the resource usage of this feature before we decide whether to implement this feature.
 
 #### Detailed transcript of raw data can be found here: 
 https://drive.google.com/open?id=16P3uQPyn00xi-Zis6qRrwXN4gtSPq-mUdKrvEvPadRA
