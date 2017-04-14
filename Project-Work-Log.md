@@ -81,6 +81,10 @@
 * Add feature for edit user's password or username, pull request created. [PR](https://github.com/nus-mtp/movie-pigeon-server/pull/32/files)
 * Code style refinement. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/48f40c10fb0e6e131225d1bc9772522106cb2741) and [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/51a03af880a39e4c64cee33716d2d046b6d5baf0)
 
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Implemented new user registration. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/237049006e501c4de559c3243b5cb7c06276c4bb)
+* Implemented login feature for existing users. [step1](https://github.com/nus-mtp/movie-pigeon-android/commit/f231bb98e136447c072b3048fd1fba8b6d615683) [step2](https://github.com/nus-mtp/movie-pigeon-android/commit/69e51a04e67409d5add77d79d65a6f475134826f) [step3](https://github.com/nus-mtp/movie-pigeon-android/commit/b535bdbb6a2567541ce8adc98fc9d6932aabb964)
+
 # Week 6
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Major change in extractor structure, less coupling
@@ -116,6 +120,11 @@
 * Add EventBus dependency, to instantly update the data in the local movie list. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/15e9d142658cbe1521660678067a3ec2d2e51f42)
 * Update the design of signin page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/ddbada13a27c034316fb3abec13a8147b953abde)
 
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Implemented logout system. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/18c72332f1cd2eeb7acde8ee8f1a212246bdf6f3)
+* Implemented change username and change password in me page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/9ae9457ca935cbc9a186970590f1edf158b675ad)
+* Several code refactoring.
+
 # Week 7
 ### [@Sheng Xuan](https://github.com/Sheng-Xuan):
 * PR:[Link](https://github.com/nus-mtp/movie-pigeon-android/pull/6)
@@ -128,6 +137,9 @@
 * Add api for cinema and now showing movie. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/47113d1f5e5e44e852ee932a2f38d66df2606e95)
 * Major code refactoring to remove direct call of orm from controllers.
 * Add test cases for edit user credentials. [commit](https://github.com/nus-mtp/movie-pigeon-server/commit/2bd985a6c6837502d2db72181e605706c1fae4bf)
+
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Refactored sign-in page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/c1a5014d281d79a866df594ebeb96ff111b03449)
 
 # Week 8
 ### [@Song Zhiwen](https://github.com/zzzzwen):
@@ -143,6 +155,10 @@
 * Add now showing movies on home page.
 * Add recommendations on home page.(wait for backend support)
 * Fix a display bug.
+
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Added reset password function. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/6b2441f529b69f76d6beb619b255c6f0aa197708)
+* Added third party sign up support for Traktv. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/a44200a5cdb314e509641de9741439296bec9ecd)
 
 # Week 9
 ### [@Song Yikun](https://github.com/Shadowsong27):
@@ -169,6 +185,12 @@
 * Add tests to two activities.
 * Fix some bugs.
 
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Several UI updates. [forgot password](https://github.com/nus-mtp/movie-pigeon-android/commit/e628779fc4fd14ec189f2f1e842c86225d741525) [registration](https://github.com/nus-mtp/movie-pigeon-android/commit/c5130cdb5db836109330d30adbb7630044420e00) [me page](https://github.com/nus-mtp/movie-pigeon-android/commit/4565ea58e7134bdcc282b12151453d0d147cbb18)
+* Settings rework. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/99044d29ff0829391333620776beb50a614873df)
+* Added third party sign up support for TMDB. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/67ceb8f10a2332dfc11bdc1bec766dea7ac89254)
+* Added some basic UI tests.
+
 # Week 10
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * allow the extraction of cinema coordinates
@@ -176,10 +198,18 @@
 * optimised cinema schedule logic
 * complete recommendation logic
 
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Reworked now showing page to cinema page. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/a52e4daf22f9711765813f756eed0023834378b3)
+* Added GPS implementation. [commit](https://github.com/nus-mtp/movie-pigeon-android/commit/04837b53f930b592afa64bc0a83adda173adb685)
+
 # Week 11
 ### [@Song Yikun](https://github.com/Shadowsong27):
 * Project pages touch up
 * automation script for recommendation
+
+### [@Guo Mingxuan](https://github.com/Carl26):
+* Several fixes to GPS performance.
+* [PR](https://github.com/nus-mtp/movie-pigeon-android/pull/17)
 
 # Week 12
 ### [@Song Yikun](https://github.com/Shadowsong27):
